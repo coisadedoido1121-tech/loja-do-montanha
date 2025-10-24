@@ -1,0 +1,2 @@
+Place product images in this folder. Example filenames used in index.php: fogao.jpg, microondas.jpg, lavadora.jpg, lava_loucas.jpg, aspirador.jpg, ar.jpg, forno.jpg
+You can replace them with real product photos.
